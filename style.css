@@ -1,0 +1,187 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: rgb(168, 154, 187);
+    color: #333;
+}
+
+/* Header */
+header {
+    background: #493b70;
+    color: white;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+nav a:hover {
+    color: #ffd166;
+}
+
+/* Home */
+.home {
+    min-height: 85vh;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 50px 8%;
+    background: rgb(168, 154, 187);;
+    flex-wrap: wrap;
+}
+
+.home-content {
+    max-width: 500px;
+}
+
+.home h1 {
+    color: #493b70;
+    font-size: 40px;
+    margin: 15px 0;
+}
+
+.home p {
+    line-height: 1.7;
+}
+
+.profile img {
+    width: 280px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.btn {
+    display: inline-block;
+    background: #493b70;
+    color: white;
+    padding: 12px 25px;
+    margin-top: 20px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* All Sections */
+section {
+    padding: 60px 8%;
+    text-align: center;
+}
+
+section h2 {
+    color: #493b70;
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+section p {
+    line-height: 1.8;
+}
+
+/* Cards */
+.card {
+    display: inline-block;
+    background: white;
+    width: 250px;
+    padding: 25px;
+    margin: 12px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px #ddd;
+}
+
+.card h3 {
+    color: #493b70;
+    margin-bottom: 12px;
+}
+
+/* Skills */
+.skills-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.skill {
+    background: #493b70;
+    color: white;
+    padding: 18px 25px;
+    border-radius: 8px;
+}
+
+/* Contact */
+form {
+    max-width: 500px;
+    margin: auto;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 15px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+textarea {
+    height: 120px;
+}
+
+button {
+    background: #493b70;
+    color: white;
+    padding: 13px 30px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover, .btn:hover {
+    background: #725a9e;
+}
+
+/* Footer */
+footer {
+    background: #493b70;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Responsive */
+@media(max-width: 768px) {
+    header {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav {
+        text-align: center;
+    }
+
+    nav a {
+        display: inline-block;
+    }
+
+    .home {
+        text-align: center;
+        gap: 30px;
+    }
+
+    .home h1 {
+        font-size: 30px;
+    }
+}
